@@ -1,5 +1,7 @@
 # Workshops-Macropad
-A custom 6-key keyboard with rotary encoder, 3D-printed case with integrated plate mounting, and VIA firmware.
+A custom 6-key keyboard with hotswap, RGB, rotary encoder, 3D-printed case with integrated plate mounting, and VIA/QMK firmware.
+
+![image of the assembled pcb, without case](assembled_pcb.jpeg)
 
 ## Bill of Materials
 ### Required
